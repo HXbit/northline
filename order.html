@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>订单 · Northline</title>
+  <meta name="description" content="查看北纬货栈订单并生成订单条。确认库存前不用付款。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-seller="ggzzysrzys@gmail.com">
+  <a class="skip" href="#main">跳到内容</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="mark" href="index.html">NORTHLINE<small>北纬货栈</small></a>
+      <nav class="nav">
+        <a href="index.html">清单</a>
+        <a href="about.html">关于</a>
+        <a href="order.html" aria-current="page">订单 <span class="count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+    <main id="main">
+      
+      <div class="page-head"><h1>订单</h1><p class="lede">先核对商品。生成订单条之后，卖家确认有货和运费，再付款。</p></div>
+      <div data-order-root></div>
+      <form id="order-form" class="form-grid">
+        <label><span>收货人</span><input name="name" autocomplete="name" required></label>
+        <label><span>邮箱</span><input name="email" type="email" autocomplete="email" required></label>
+        <label><span>国家或地区</span><input name="country" autocomplete="country-name" required></label>
+        <label><span>城市</span><input name="city" autocomplete="address-level2"></label>
+        <label><span>备注</span><textarea name="note" rows="3" placeholder="颜色、米数，或工程机械的机型"></textarea></label>
+        <p class="error" data-form-error></p>
+        <button type="submit">生成订单条</button>
+      </form>
+      <pre class="slip" data-slip hidden></pre>
+      <p><a class="button" data-mail hidden href="#">用邮件发送订单条</a></p>
+    </main>
+    <footer class="foot">
+      <a href="shipping.html">发货</a>
+      <a href="refund.html">退换</a>
+      <a href="privacy.html">隐私</a>
+      <a href="terms.html">条款</a>
+      <a href="contact.html">联系</a>
+      <a href="mailto:ggzzysrzys@gmail.com">ggzzysrzys@gmail.com</a>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
