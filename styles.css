@@ -285,8 +285,8 @@ h1 span { color: var(--brass); }
 
 .product {
   display: grid;
-  grid-template-columns: 14rem 1fr;
-  gap: 2rem;
+  grid-template-columns: minmax(18rem, 26rem) 1fr;
+  gap: 2.2rem;
   align-items: start;
   padding-bottom: 3rem;
 }
@@ -464,4 +464,135 @@ button:hover,
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+}
+
+/* Enhanced Gallery & Visual Upgrade */
+.hero-visual {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--panel);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
+}
+
+.hero-visual img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.gallery {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.gallery-main {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--panel);
+  position: relative;
+}
+
+.gallery-main img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.gallery-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  background: rgba(16, 20, 14, 0.84);
+  border: 1px solid var(--line);
+  color: var(--brass);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.gallery-thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+}
+
+.thumb-btn {
+  padding: 0;
+  border: 1px solid var(--line-soft);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--panel);
+  cursor: pointer;
+  opacity: 0.72;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.thumb-btn[aria-current="true"],
+.thumb-btn:hover {
+  opacity: 1;
+  border-color: var(--brass);
+}
+
+.thumb-btn img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.row-media {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.row-thumb {
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  flex-shrink: 0;
+  background: var(--panel);
+}
+
+.trust-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.9rem 0 1.2rem;
+}
+
+.trust-pill {
+  font-size: 0.8rem;
+  color: var(--mist);
+  border: 1px solid var(--line-soft);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 0.28rem 0.65rem;
+  border-radius: 6px;
+}
+
+.store-banner {
+  margin-top: 1.4rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(214, 178, 94, 0.12), rgba(29, 37, 25, 0.9));
+}
+
+.store-banner strong {
+  display: block;
+  color: var(--brass);
+  margin-bottom: 0.25rem;
+}
+
+.store-banner p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--mist);
 }
